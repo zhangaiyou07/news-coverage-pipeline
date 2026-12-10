@@ -1,0 +1,6 @@
+.env
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+scripts/tfidf_results.csv
+data/mamdani_whitelist_data.csv
